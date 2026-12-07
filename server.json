@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.codygao2020/nyx-tarot",
+  "title": "NYX Tarot MCP Server",
+  "description": "Free, anonymous, read-only tarot card draws (1-card, 3-card, yes/no) and full 78-card upright/reversed meanings with original HD artwork over Streamable HTTP.",
+  "version": "0.1.5",
+  "repository": {
+    "url": "https://github.com/codygao2020/nyx-tarot-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.nyxtarot.com/mcp"
+    }
+  ]
+}
